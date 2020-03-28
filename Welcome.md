@@ -1,1 +1,0 @@
-This is my wiki full of notes from online algorithm classes!
