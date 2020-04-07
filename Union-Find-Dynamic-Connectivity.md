@@ -64,3 +64,15 @@ The root of 3 is 6: 3 -> 5 -> 2 -> 6
 
 The root of 7 is 6: 7 -> 1 -> 9 -> 5 -> 2 -> 6
 ```
+
+## Other Notes
+
+- Quick-union is also too slow
+
+**Quick-find defect**
+- Union too expensive(N array accesses)
+- Trees are flat, but too expensive to keep them flat
+
+**Quick-union defect**
+- Trees can get tall
+- Find to expensive(could be N array accesses)
