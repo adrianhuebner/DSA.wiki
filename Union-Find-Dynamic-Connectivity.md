@@ -41,6 +41,26 @@ Maximum set of objects that are mutually connected.
 
 ## Quick Union
 
-* Lazy approach to the algorithm design, where we try and avoid doing work until we have to do that work
+* Lazy approach to the algorithm design, where we try and avoid doing work until we have to do that work, using the same data type an array with size N
 
 **Union** In order to merge the components containing the two values, you have to set the id of the value one's root to the id of value two's root
+
+### Data Type is Array
+****
+
+![Quick-union](https://algs4.cs.princeton.edu/15uf/images/quick-union-overview.png)
+
+- We can think of the array as representing a set of trees, which is called a forest
+  - For each entry in the array is going to contain a reference to its parent in the tree
+
+- Suppose that a quick-union data structure on 10 elements that the id[] array is
+
+```java
+id:    0 1 2 3 4 5 6 7 8 9
+id[i]: 0 9 6 5 4 2 6 1 0 5
+
+// What is the roots of 3 and 7
+The root of 3 is 6: 3 -> 5 -> 2 -> 6
+
+The root of 7 is 6: 7 -> 1 -> 9 -> 5 -> 2 -> 6
+```
